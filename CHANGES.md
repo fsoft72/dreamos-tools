@@ -1,5 +1,20 @@
 # Changes
 
+## 2026-11-30 - todofy and TMOP added to the dreamos-install catalog
+
+- New app `apps/office/todofy`: installs the latest `amd64` deb of
+  `salarzeidanlou/todofy` from GitHub Releases with `apt`. The release has no
+  checksum file, so the install script verifies the SHA256 digest GitHub records
+  for the asset (API `digest` field); `updatable` is true. Icon:
+  `src-tauri/icons/128x128.png`; screenshot: `docs/today.png` scaled to 1440x900.
+  The license is "other" (source-available), noted in the README.
+- New app `apps/system/tmop`: installs the latest `x64` deb of `tekikaito/tmop`
+  with `apt`, verified against the per-asset `.sha256` file; `updatable` is true.
+  Icon: `assets/icon/tmop-256.png` scaled to 128x128; screenshot:
+  `docs/screenshots/linux-summary-light.png`.
+  Checked (both): install, check, uninstall in a clean `ubuntu:24.04` container.
+  NOT checked: the apps on a real desktop, the catalog UI.
+
 ## 2026-11-30 - NeoHtop added to the dreamos-install catalog
 
 - New app `apps/system/neohtop`: installs the latest `x86_64` deb of
