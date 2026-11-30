@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-11-30 - Prism Download Manager added to the dreamos-install catalog
+
+- New app `apps/internet/prism`: installs the latest `amd64` deb of
+  `FortoGraphy/prism-download-manager` from GitHub Releases with `apt`, verified
+  against the release `SHA256SUMS.txt`; `updatable` is true. Icon:
+  `app/src-tauri/icons/128x128.png`; screenshot: `docs/screenshots/details-window.png`.
+  Checked: install, check, uninstall in a clean `ubuntu:24.04` container.
+  NOT checked: the app on a real desktop, the catalog UI.
+
 ## 2026-11-30 - FlipFile added to the dreamos-install catalog
 
 - New app `apps/system/flipfile`: installs the latest `amd64` deb of

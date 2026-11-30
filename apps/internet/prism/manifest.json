@@ -1,0 +1,12 @@
+{
+  "name": "Prism Download Manager",
+  "icon": "icon.png",
+  "readme": "README.md",
+  "check": "check.sh",
+  "install": "install.sh",
+  "uninstall": "uninstall.sh",
+  "updatable": true,
+  "screenshot": "screenshot.png",
+  "github": "https://github.com/FortoGraphy/prism-download-manager",
+  "homepage": "https://prismdl.site"
+}
