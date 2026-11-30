@@ -1,5 +1,22 @@
 # Changes
 
+## 2026-11-30 - disktree, SquirrelDisk and Sniffnet added to the dreamos-install catalog
+
+- New app `apps/system/disktree`: installs the latest `x86_64` tarball of
+  `tobi/disktree` system-wide under `/usr/local` (running the installer shipped
+  in the archive), verified against the per-asset `.sha256` file; `updatable`
+  is true. Icon: `disktree.svg` from the archive rendered at 128x128.
+- New app `apps/system/squirreldisk`: installs the latest `x86_64` archive of
+  `adileo/squirreldisk` into `/opt/squirreldisk` (command + menu entry), verified
+  against the SHA256 digest GitHub records for the asset (no checksum file is
+  published); installs the GUI libraries it needs with `apt`.
+- New app `apps/internet/sniffnet`: installs the latest `amd64` deb of
+  `GyulyVGC/sniffnet` with `apt`, verified against the GitHub asset digest. The
+  package post-install script needs `setcap`, so the install script installs
+  `libcap2-bin` first.
+  Checked (all): install, check, uninstall in a clean `ubuntu:24.04` container.
+  NOT checked: the apps on a real desktop, the catalog UI.
+
 ## 2026-11-30 - todofy and TMOP added to the dreamos-install catalog
 
 - New app `apps/office/todofy`: installs the latest `amd64` deb of
