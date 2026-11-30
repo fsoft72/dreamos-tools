@@ -1,5 +1,18 @@
 # Changes
 
+## 2026-11-30 - HippoxOS and PI Desktop added to the dreamos-install catalog
+
+- New app `apps/ai/hippoxos`: installs the latest `linux_x86_64` deb of
+  `HippoxHQ/hippoxOS` (package `hippox-os`) with `apt`, verified against the
+  SHA256 digest GitHub records for the asset; `updatable` is true. Icon: the
+  128x128 icon of the deb; screenshot: a frame of the project demo GIF.
+- New app `apps/ai/pi-desktop`: installs the latest `amd64` deb of
+  `vastsa/PI-Desktop` (package `pi-desktop`) with `apt`, same digest check;
+  `updatable` is true. Icon: the 512x512 icon of the deb scaled to 128x128;
+  screenshot: `docs/public/readme/home.webp`.
+  Checked (both): install, check, uninstall in a clean `ubuntu:24.04` container.
+  NOT checked: the apps on a real desktop, the catalog UI.
+
 ## 2026-11-30 - Kitter added to the dreamos-install catalog (new category "AI")
 
 - New app `apps/ai/kitter` (new category "Ai"): installs the latest
