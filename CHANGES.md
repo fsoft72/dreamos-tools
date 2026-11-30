@@ -1,5 +1,16 @@
 # Changes
 
+## 2026-11-30 - Kitter added to the dreamos-install catalog (new category "AI")
+
+- New app `apps/ai/kitter` (new category "Ai"): installs the latest
+  `desktop-linux-x86_64` archive of `what1f/kitter` into `/opt/kitter` (command
+  `kitter` and menu entry), verified against the SHA256 digest GitHub records for
+  the asset (no checksum file is published); `updatable` is true. Icon: the
+  project icon scaled to 128x128; screenshot: `assets/readme/hero.en.png`.
+  Checked: install, check, uninstall in a clean `ubuntu:24.04` container.
+  NOT checked: the app on a real desktop, the catalog UI.
+- `herval/littleguys` was NOT added: its releases only ship macOS and Windows builds.
+
 ## 2026-11-30 - VoiceStudio added to the dreamos-install catalog
 
 - New app `apps/audio/voicestudio`: installs the latest `linux-x64` deb of
