@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-11-30 - FlipFile added to the dreamos-install catalog
+
+- New app `apps/system/flipfile`: installs the latest `amd64` deb of
+  `wcksnrdn/flipfile` from GitHub Releases with `apt`, verified against the
+  release `SHA256SUMS.txt`; `updatable` is true. Icon: `src-tauri/icons/128x128.png`
+  of the project; screenshot: `docs/media/social-preview.png`.
+  Checked: install, check, uninstall in a clean `ubuntu:24.04` container.
+  NOT checked: the app on a real desktop, the catalog UI.
+
 ## 2026-11-30 - FlashTester added to the dreamos-install catalog
 
 - New app `apps/system/flashtester` (new category "System"): installs the latest
