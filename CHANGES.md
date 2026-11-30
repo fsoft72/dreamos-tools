@@ -1,5 +1,16 @@
 # Changes
 
+## 2026-11-30 - FlashTester added to the dreamos-install catalog
+
+- New app `apps/system/flashtester` (new category "System"): installs the latest
+  static `x86_64` binary of `Dissimilis/FlashTester` from GitHub Releases into
+  `/opt/flashtester`, verified against the release `SHA256SUMS`. Creates a
+  `flashtester` command and a GUI menu entry; `updatable` is true. Icon: generated
+  128x128 image (the project ships none); screenshot: `assets/screenshot-result.png`.
+  Checked: install, check, uninstall in a clean `ubuntu:24.04` container,
+  `flashtester --version` gives 0.4.1. NOT checked: the GUI on a real desktop,
+  the catalog UI.
+
 ## 2026-11-03 - Craft Anything added to the dreamos-install catalog
 
 - New app `apps/development/craft-anything`: installs the latest `x86_64` deb of
