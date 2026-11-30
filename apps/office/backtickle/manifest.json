@@ -1,0 +1,12 @@
+{
+  "name": "Backtickle",
+  "icon": "icon.png",
+  "readme": "README.md",
+  "check": "check.sh",
+  "install": "install.sh",
+  "uninstall": "uninstall.sh",
+  "updatable": true,
+  "screenshot": "screenshot.png",
+  "github": "https://github.com/masud90/backtickle",
+  "homepage": "https://masud90.github.io/backtickle/"
+}

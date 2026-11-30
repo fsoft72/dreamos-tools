@@ -1,0 +1,12 @@
+{
+  "name": "Quiet.md",
+  "icon": "icon.png",
+  "readme": "README.md",
+  "check": "check.sh",
+  "install": "install.sh",
+  "uninstall": "uninstall.sh",
+  "updatable": true,
+  "screenshot": "screenshot.png",
+  "github": "https://github.com/s1dashu/quiet-md",
+  "homepage": "https://quiet.md"
+}

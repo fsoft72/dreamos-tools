@@ -1,5 +1,38 @@
 # Changes
 
+## 2026-11-30 - 20 more apps added to the dreamos-install catalog
+
+All install scripts download the latest release from GitHub, verify the SHA256
+(the digest GitHub records for the asset, or the release checksum file when it
+exists) and are `updatable`. Icons come from the package or the repository;
+screenshots from the repository README (scaled to at most 1600 px wide).
+Checked (all): install, check, uninstall in a clean `ubuntu:24.04` container.
+NOT checked: the apps on a real desktop, the catalog UI.
+
+- deb installed with `apt` (amd64):
+  `apps/internet/flectar-mail` (`flectar/mail`, alpha), `apps/system/mangodisk`
+  (`harry0703/MangoDisk`), `apps/development/yaak` (`mountain-loop/yaak`, the
+  non-CEF deb), `apps/internet/oryxis` (`wilsonglasser/oryxis`),
+  `apps/system/smabar` (`PleasePrompto/smabar`), `apps/office/markview`
+  (`szdytom/markview`), `apps/internet/multron-download-manager`
+  (`Multron-Community/Multron-Download-Manager`), `apps/office/finoinc`
+  (`mateusfonsek/finoinc`), `apps/office/ashlr-md` (`ashlrai/ashlr-md`),
+  `apps/office/backtickle` (`masud90/backtickle`), `apps/office/oleafly`
+  (`Oleafly/Oleafly`), `apps/office/textus` (`CatVinci-Studio/Textus`),
+  `apps/graphics/fotollection` (`hoangphi01/fotollection`),
+  `apps/video/openscreen` (`getopenscreen/openscreen`).
+- No deb in the release, installed into `/opt/<app>` with a command and a menu entry:
+  `apps/office/panoply` (`anzal1/panoply`, uses the installer shipped in the
+  archive, under `/usr/local`), `apps/development/fluxcode` (`MuaraAI/FluxCode`,
+  the "Development" build tagged as latest), `apps/graphics/gridvana`
+  (`osdodo/gridvana`), `apps/office/quiet-md` (`s1dashu/quiet-md`, AppImage
+  unpacked with `--appimage-extract`, no FUSE), `apps/audio/sonora`
+  (`sonorahq/sonora`, AppImage unpacked), `apps/video/frame` (`66HEX/frame`,
+  tar.gz).
+- Notes: GUI apps built on GPUI/wgpu get the Vulkan loader and Mesa drivers;
+  Oleafly, Textus, Fotollection, Finoinc, smabar, Multron and Yaak pull their
+  libraries through `apt` from the deb dependencies.
+
 ## 2026-11-30 - disktree, SquirrelDisk and Sniffnet added to the dreamos-install catalog
 
 - New app `apps/system/disktree`: installs the latest `x86_64` tarball of
