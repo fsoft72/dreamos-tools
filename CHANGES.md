@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-11-30 - NeoHtop added to the dreamos-install catalog
+
+- New app `apps/system/neohtop`: installs the latest `x86_64` deb of
+  `Abdenasser/neohtop` (package `neo-htop`) from GitHub Releases with `apt`,
+  verified against the release `SHA256SUMS`; `updatable` is true. Icon: the
+  project `app-icon.png` scaled to 128x128; screenshot: `docs/assets/neohtop-desktop.png`.
+  Checked: install, check, uninstall in a clean `ubuntu:24.04` container.
+  NOT checked: the app on a real desktop, the catalog UI.
+
 ## 2026-11-30 - Prism Download Manager added to the dreamos-install catalog
 
 - New app `apps/internet/prism`: installs the latest `amd64` deb of
