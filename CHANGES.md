@@ -1,5 +1,15 @@
 # Changes
 
+## 2026-11-30 - VoiceStudio added to the dreamos-install catalog
+
+- New app `apps/audio/voicestudio`: installs the latest `linux-x64` deb of
+  `debpalash/VoiceStudio` (package `voicestudio-electron`) with `apt`, verified
+  against the SHA256 digest GitHub records for the asset; `updatable` is true.
+  Icon: the 512x512 icon of the deb scaled to 128x128; screenshot:
+  `docs/media/electron/voice-cloning.webp`.
+  Checked: install, check, uninstall in a clean `ubuntu:24.04` container.
+  NOT checked: the app on a real desktop, the catalog UI.
+
 ## 2026-11-30 - 20 more apps added to the dreamos-install catalog
 
 All install scripts download the latest release from GitHub, verify the SHA256
