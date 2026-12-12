@@ -1,5 +1,34 @@
 # Changes
 
+## 2026-12-12 - 43 FormAI apps added to the dreamos-install catalog
+
+- One app per entry of the "Form Apps" menu of https://formai.tools/, all from
+  the GitHub organisation `nodemode-dev`:
+  - `apps/system`: formportal, formtray, formtools.
+  - `apps/graphics`: formvis, formlit, formpath, formsurface, formsculpt,
+    formshot, formdam, formdepth.
+  - `apps/design`: formfabric, formdesign, formcad, formref, formweb,
+    formpublisher, formblocks.
+  - `apps/video`: formvfx, formencoder, formcut, formrec, formmorpheus,
+    formrig, formpromo, formavatar.
+  - `apps/audio`: formwav.
+  - `apps/office`: formpdf, formdeck, formcel, formtxt, formmd, formledger,
+    formcite, formchem.
+  - `apps/internet`: formsocial, formnet.
+  - `apps/development`: formsubstrate.
+  - `apps/ai`: format, formcraft, formslot, formmcp, formskills.
+- 41 apps install the latest x86_64 deb with `apt`. `formrec` has no deb: its
+  AppImage is unpacked into `/opt/formrec`. `formslot` is a command line tool
+  installed into `/opt/formslot`. Downloads are verified against the SHA256
+  digest GitHub records for the asset; all are `updatable`.
+- Icons come from each repository (FormSlot has none), screenshots from the
+  product pages.
+  Checked: catalog scan without warnings, each asset filter matches one file of
+  the latest release; install, check, uninstall in a clean `ubuntu:24.04`
+  container for formvis, formsubstrate, formmd, formrec and formslot.
+  NOT checked: install of the other 38, the apps on a real desktop, the catalog
+  UI.
+
 ## 2026-11-30 - HippoxOS and PI Desktop added to the dreamos-install catalog
 
 - New app `apps/ai/hippoxos`: installs the latest `linux_x86_64` deb of
